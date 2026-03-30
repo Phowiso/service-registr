@@ -1,0 +1,35 @@
+{
+  "name": "user-registration-service",
+  "version": "1.0.0",
+  "description": "Учебный проект: сервис регистрации пользователей с фронтендом и тестами на Jest",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "jest --runInBand",
+    "test:unit": "jest tests/unit --runInBand",
+    "test:functional": "jest tests/functional --runInBand"
+  },
+  "keywords": [
+    "express",
+    "jest",
+    "registration",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.1.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js"
+    ]
+  }
+}
